@@ -5,498 +5,388 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Michelle B. Gianan | Portfolio</title>
     <style>
-        * {margin:0;padding:0;box-sizing:border-box;}
-        html {scroll-behavior:smooth;}
+        * {margin: 0; padding: 0; box-sizing: border-box;}
+        html {scroll-behavior: smooth;}
         body {
-            font-family:'Segoe UI', 'Helvetica Neue', sans-serif;
-            line-height:1.8;
-            color:#1f2937;
-            background:linear-gradient(135deg,#f0f4ff 0%,#f5f0ff 50%,#fdf4ff 100%);
-            min-height:100vh;
+            font-family: 'Segoe UI', Arial, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background: #ffffff;
         }
-        a {text-decoration:none;color:inherit;transition:all 0.3s ease;}
-        ul {list-style:none;}
-        img {max-width:100%;height:auto;display:block;}
-        .container {max-width:1100px;margin:0 auto;padding:0 2rem;}
-
-        /* ===== HEADINGS ===== */
-        .section-title {
-            text-align:center;
-            font-size:2.1rem;
-            margin-bottom:2.5rem;
-            color:#3b5bdb;
-            position:relative;
-            letter-spacing:0.5px;
+        a {text-decoration: none; color: inherit;}
+        ul {list-style: none;}
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 0 2rem;
         }
-        .section-title span {
-            background:linear-gradient(90deg,#3b5bdb,#7c3aed);
-            -webkit-background-clip:text;
-            -webkit-text-fill-color:transparent;
-            background-clip:text;
-        }
-        .section-title::after {
-            content:'';
-            display:block;
-            width:70px;
-            height:4px;
-            background:linear-gradient(90deg,#638aff,#a78bfa);
-            margin:0.6rem auto 0;
-            border-radius:3px;
-        }
-        .section-desc {
-            text-align:center;
-            color:#6b7280;
-            margin-bottom:2.5rem;
-            font-size:1.05rem;
-        }
-
-        /* ===== CARDS ===== */
-        .content-card {
-            background:rgba(255,255,255,0.85);
-            backdrop-filter:blur(10px);
-            padding:2.8rem;
-            border-radius:20px;
-            box-shadow:0 8px 32px rgba(99,102,241,0.12);
-            max-width:800px;
-            margin:0 auto;
-            border:1px solid rgba(167,139,250,0.15);
-            transition:transform 0.3s ease, box-shadow 0.3s ease;
-        }
-        .content-card:hover {
-            transform:translateY(-3px);
-            box-shadow:0 12px 40px rgba(124,58,237,0.15);
-        }
-        .content-card p {margin-bottom:1.2rem;color:#374151;font-size:1.05rem;}
-        .content-card p:last-child {margin-bottom:0;}
 
         /* ===== NAVIGATION ===== */
-        .navbar {
-            background:rgba(255,255,255,0.8);
-            backdrop-filter:blur(12px);
-            padding:1.3rem 0;
-            position:sticky;
-            top:0;
-            z-index:100;
-            box-shadow:0 2px 20px rgba(99,102,241,0.08);
+        nav {
+            padding: 1.5rem 0;
+            margin-bottom: 2rem;
         }
-        .nav-container {
-            max-width:1100px;
-            margin:0 auto;
-            padding:0 2rem;
-            display:flex;
-            justify-content:space-between;
-            align-items:center;
-            flex-wrap:wrap;
+        .nav-wrapper {
+            max-width: 1100px;
+            margin: 0 auto;
+            padding: 0 2rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+flex-wrap: wrap;
         }
-        .nav-logo {
-            font-size:1.7rem;
-            font-weight:800;
-            background:linear-gradient(90deg,#3b5bdb,#7c3aed);
-            -webkit-background-clip:text;
-            -webkit-text-fill-color:transparent;
-            background-clip:text;
-            letter-spacing:0.8px;
+        .logo {
+            font-size: 1.5rem;
+            font-weight: 700;
+            color: #2563eb;
         }
-        .nav-links {display:flex;gap:1.8rem;flex-wrap:wrap;}
+        .nav-links {
+            display: flex;
+            gap: 2rem;
+            flex-wrap: wrap;
+            font-size: 0.95rem;
+        }
         .nav-links a {
-            color:#4b5563;
-            font-weight:600;
-            padding:0.4rem 0.2rem;
-            border-bottom:2px solid transparent;
-            position:relative;
+            color: #4b5563;
+            transition: color 0.3s;
         }
-        .nav-links a::after {
-            content:'';
-            position:absolute;
-            width:0;
-            height:2px;
-            bottom:-2px;
-            left:50%;
-            background:linear-gradient(90deg,#638aff,#a78bfa);
-            transition:all 0.3s ease;
-            transform:translateX(-50%);
+        .nav-links a:hover {
+            color: #2563eb;
         }
-        .nav-links a:hover {color:#6d28d9;}
-        .nav-links a:hover::after {width:100%;}
 
-        /* ===== HERO ===== */
+        /* ===== HERO SECTION ===== */
         .hero {
-            padding:5rem 2rem;
-            background:linear-gradient(135deg,#e0e7ff 0%,#ede9fe 45%,#f3e8ff 100%);
-            min-height:92vh;
-            display:flex;
-            align-items:center;
+            padding: 3rem 0 5rem;
+            text-align: center;
         }
-        .hero-container {
-            max-width:1100px;
-            margin:0 auto;
-            display:grid;
-            grid-template-columns:1fr 1.5fr;
-            gap:4rem;
-            align-items:center;
+        .hero-content {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 3rem;
+            flex-wrap: wrap;
         }
-        .hero-image {display:flex;justify-content:center;}
-        .profile-pic {
-            width:300px;
-            height:300px;
-            border-radius:50%;
-            object-fit:cover;
-            border:7px solid transparent;
-            background:linear-gradient(white,white) padding-box,
-                        linear-gradient(135deg,#638aff,#a78bfa,#c084fc) border-box;
-            box-shadow:0 12px 40px rgba(99,102,241,0.25);
-            transition:transform 0.4s ease, box-shadow 0.4s ease;
+        .profile-img {
+            width: 220px;
+            height: 220px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 4px solid #a5b4fc;
         }
-        .profile-pic:hover {
-            transform:scale(1.06) rotate(2deg);
-            box-shadow:0 18px 50px rgba(124,58,237,0.3);
+        .hero-text h1 {
+            font-size: 2.5rem;
+color: #2563eb;
+            margin-bottom: 0.5rem;
         }
-        .hero-content h1 {
-            font-size:3rem;
-            background:linear-gradient(90deg,#3b5bdb,#7c3aed);
-            -webkit-background-clip:text;
-            -webkit-text-fill-color:transparent;
-            background-clip:text;
-            margin-bottom:0.4rem;
+        .hero-text h2 {
+            font-size: 1.3rem;
+            color: #4f46e5;
+            margin-bottom: 0.8rem;
+            font-weight: 600;
         }
-        .hero-content h2 {
-            font-size:1.7rem;
-            color:#6d28d9;
-            margin-bottom:0.6rem;
-            font-weight:700;
+        .hero-text p.subtitle {
+            color: #6b7280;
+            margin-bottom: 1rem;
         }
-        .subtitle {
-            font-size:1.15rem;
-            color:#6b7280;
-            margin-bottom:1.8rem;
-            font-style:italic;
+        .hero-text p.desc {
+            color: #4b5563;
+            max-width: 450px;
+            margin-bottom: 1.5rem;
         }
-        .intro {
-            font-size:1.1rem;
-            color:#4b5563;
-            margin-bottom:2.2rem;
-            line-height:1.9;
+        .quote {
+            font-style: italic;
+            color: #4f46e5;
+            font-weight: 500;
+            margin-bottom: 1.5rem;
         }
         .btn {
-            display:inline-block;
-            padding:1rem 2.4rem;
-            background:linear-gradient(90deg,#3b5bdb,#7c3aed);
-            color:white;
-            border-radius:50px;
-            font-weight:700;
-            letter-spacing:0.6px;
-            box-shadow:0 6px 20px rgba(59,91,219,0.35);
-            transition:all 0.3s ease;
+            display: inline-block;
+            padding: 0.75rem 2rem;
+            background: linear-gradient(90deg, #2563eb, #7c3aed);
+            color: white;
+            border-radius: 50px;
+            font-weight: 600;
+            transition: transform 0.3s;
         }
         .btn:hover {
-            transform:translateY(-4px);
-            box-shadow:0 10px 30px rgba(109,40,217,0.4);
+            transform: translateY(-2px);
         }
 
-        /* ===== SECTIONS BASE ===== */
-        .about, .education, .skills, .interests, .goals, .contact {
-            padding:5rem 2rem;
+        /* ===== SECTIONS GENERAL ===== */
+section {
+            padding: 3rem 0;
         }
-        .about {background:rgba(255,255,255,0.5);}
-        .education {background:rgba(224,231,255,0.3);}
-        .skills {background:rgba(255,255,255,0.5);}
-        .interests {background:rgba(239,234,255,0.3);}
-        .goals {background:rgba(255,255,255,0.5);}
+        .section-title {
+            text-align: center;
+            font-size: 1.8rem;
+            color: #2563eb;
+            margin-bottom: 2rem;
+            position: relative;
+        }
+        .section-title::after {
+            content: '';
+            display: block;
+            width: 80px;
+            height: 3px;
+            background: linear-gradient(90deg, #60a5fa, #a78bfa);
+            margin: 0.5rem auto 0;
+            border-radius: 2px;
+        }
+        .card {
+            background: #f9fafb;
+            padding: 2rem;
+            border-radius: 12px;
+            max-width: 700px;
+            margin: 0 auto;
+        }
+        .card p {
+            color: #4b5563;
+            margin-bottom: 1rem;
+        }
+        .card p:last-child {
+            margin-bottom: 0;
+        }
 
         /* ===== EDUCATION ===== */
-        .content-card h3 {
-            color:#3b5bdb;
-            font-size:1.5rem;
-            margin-bottom:0.6rem;
-        }
-        .school {
-            font-weight:700;
-            color:#6d28d9;
-            margin-bottom:0.4rem;
-            font-size:1.1rem;
+        .edu-item h3 {
+            font-size: 1.3rem;
+            color: #2563eb;
+            margin-bottom: 0.3rem;
+}
+        .edu-item p.school {
+            font-weight: 500;
+            margin-bottom: 0.8rem;
         }
         .status {
-            display:inline-block;
-            padding:0.4rem 1.2rem;
-            background:linear-gradient(90deg,#e0e7ff,#ede9fe);
-            color:#3b5bdb;
-            border-radius:50px;
-            font-size:0.88rem;
-            font-weight:700;
-            margin-top:0.6rem;
+            display: inline-block;
+            padding: 0.3rem 1rem;
+            background: #e5e7eb;
+            border-radius: 20px;
+            font-size: 0.9rem;
+            color: #374151;
         }
 
-        /* ===== SKILLS — C / C++ / JAVA ONLY ===== */
+        /* ===== SKILLS ===== */
         .skills-grid {
-            display:grid;
-            grid-template-columns:repeat(3,1fr);
-            gap:2rem;
-            max-width:900px;
-            margin:0 auto;
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 2rem;
+            max-width: 800px;
+            margin: 0 auto;
         }
-        .skill-card {
-            background:rgba(255,255,255,0.9);
-            padding:2.2rem 1.8rem;
-            border-radius:16px;
-            text-align:center;
-            box-shadow:0 6px 20px rgba(99,102,241,0.12);
-            border-top:5px solid transparent;
-            border-image:linear-gradient(90deg,#638aff,#a78bfa) 1;
-            transition:all 0.35s ease;
+        .skill-item {
+            text-align: center;
         }
-        .skill-card:hover {
-            transform:translateY(-10px) scale(1.03);
-            box-shadow:0 14px 35px rgba(124,58,237,0.2);
+        .skill-item h3 {
+            font-size: 1.5rem;
+            margin-bottom: 0.5rem;
         }
-        .skill-card h3 {
-            font-size:1.5rem;
-            margin-bottom:0.8rem;
-            font-weight:800;
+        .skill-item.c h3 {color: #00599C;}
+        .skill-item.cpp h3 {color: #004482;}
+        .skill-item.java h3 {color: #f89820;}
+        .skill-item p {
+            color: #6b7280;
+            font-size: 0.95rem;
         }
-        .skill-card:nth-child(1) h3 {color:#00599C;}
-        .skill-card:nth-child(2) h3 {color:#004482;}
-        .skill-card:nth-child(3) h3 {color:#f89820;}
-        .skill-card p {
-            color:#6b7280;
-            font-size:0.98rem;
-            line-height:1.6;
+        .skill-divider {
+            height: 2px;
+background: linear-gradient(90deg, transparent, #93c5fd, #c4b5fd, transparent);
+            margin-bottom: 1rem;
         }
 
-        /* ===== INTERESTS ===== */
-        .hobby-list li {
-            padding:0.7rem 0;
-            color:#374151;
-            border-bottom:1px dashed #d4d7ff;
-            font-size:1.05rem;
+        /* ===== LISTS (Interests, Goals, Fun Facts) ===== */
+        .list-item {
+            padding: 0.5rem 0;
+            color: #4b5563;
         }
-        .hobby-list li:last-child {border-bottom:none;}
+        .list-item::before {
+            content: "✓";
+            color: #4f46e5;
+            font-weight: bold;
+            margin-right: 0.75rem;
+        }
 
-        /* ===== GOALS ===== */
-        .goal-list li {
-            padding:0.8rem 0;
-            color:#374151;
-            padding-left:2rem;
-            position:relative;
-            font-size:1.05rem;
+        /* ===== MY JOURNEY ===== */
+        .journey-block h4 {
+            color: #374151;
+            margin: 1.2rem 0 0.5rem;
+            font-size: 1rem;
         }
-        .goal-list li::before {
-            content:'✓';
-            position:absolute;
-            left:0;
-            color:#7c3aed;
-            font-weight:900;
-            font-size:1.2rem;
+        .journey-block p {
+            color: #4b5563;
+            line-height: 1.7;
         }
 
         /* ===== CONTACT ===== */
         .contact {
-            background:linear-gradient(135deg,#eef2ff 0%,#f3e8ff 100%);
-            text-align:center;
+            text-align: center;
         }
-        .contact-text {
-            font-size:1.1rem;
-            color:#4b5563;
-            margin-bottom:1.2rem;
-            max-width:700px;
-            margin:0 auto 1.2rem;
+        .contact p {
+            color: #4b5563;
+            margin-bottom: 1rem;
         }
-        .contact-link a {
-            color:#3b5bdb;
-            font-weight:700;
-            border-bottom:2px solid transparent;
-            padding-bottom:2px;
-            font-size:1.05rem;
-        }
-        .contact-link a:hover {
-            border-bottom:2px solid #7c3aed;
+        .contact a {
+            color: #2563eb;
+            font-weight: 600;
         }
 
         /* ===== FOOTER ===== */
-        footer {
-            background:linear-gradient(90deg,#e0e7ff,#ede9fe,#f3e8ff);
-            padding:2.2rem;
-            text-align:center;
-            color:#4b5563;
-            font-size:0.98rem;
-            border-top:1px solid rgba(167,139,250,0.2);
-        }
-         /* ===== FACTS ===== */
-        .goal-list li {
-            padding:0.8rem 0;
-            color:#374151;
-            padding-left:2rem;
-            position:relative;
-            font-size:1.05rem;
-        }
-        .facts-list li::before {
-            content:'✓';
-            position:absolute;
-            left:0;
-            color:#7c3aed;
-            font-weight:900;
-            font-size:1.2rem;
+footer {
+            text-align: center;
+            padding: 2rem;
+            color: #6b7280;
+            font-size: 0.9rem;
         }
 
         /* ===== RESPONSIVE ===== */
-        @media (max-width:768px) {
-            .hero-container {grid-template-columns:1fr;text-align:center;gap:2.5rem;}
-            .hero-content h1 {font-size:2.2rem;}
-            .profile-pic {width:240px;height:240px;}
-            .skills-grid {grid-template-columns:1fr;max-width:320px;}
-            .content-card {padding:2rem;}
-        }
-        @media (max-width:480px) {
-            .nav-container {flex-direction:column;gap:1rem;}
-            .hero-content h1 {font-size:1.9rem;}
+        @media (max-width: 768px) {
+            .hero-content {flex-direction: column; text-align: center;}
+            .skills-grid {grid-template-columns: 1fr; gap: 1.5rem;}
+            .nav-links {gap: 1rem; margin-top: 1rem;}
         }
     </style>
 </head>
 <body>
-    <nav class="navbar">
-        <div class="nav-container">
-            <a href="#home" class="nav-logo">Michelle.</a>
-            <ul class="nav-links">
-                <li><a href="#home">Home</a></li>
-                <li><a href="#about">About Me</a></li>
-                <li><a href="#education">Education</a></li>
-                <li><a href="#skills">Skills</a></li>
-                <li><a href="#interests">Interests</a></li>
-                <li><a href="#goals">Goals</a></li>
-                <li><a href="#contact">Contact</a></li>
-                <li><a href="#fun facts">Fun Facts</a></li>
-                <li><a href="#my journey">My Journey</a>a></li>   
-            </ul>
+
+    <!-- NAVIGATION -->
+    <nav>
+        <div class="nav-wrapper">
+            <a href="#home" class="logo">Michelle.</a>
+            <div class="nav-links">
+                <a href="#home">Home</a>
+                <a href="#about">About Me</a>
+                <a href="#education">Education</a>
+                <a href="#skills">Skills</a>
+                <a href="#interests">Interests</a>
+                <a href="#goals">Goals</a>
+                <a href="#contact">Contact</a>
+                <a href="#funfacts">Fun Facts</a>
+                <a href="#journey">My Journey</a>
+</div>
         </div>
     </nav>
 
+    <!-- HOME / HERO SECTION -->
     <section id="home" class="hero">
-        <div class="hero-container">
-            <div class="hero-image">
-                <img src="profile.jpg" alt="Michelle B. Gianan" class="profile-pic">
-            </div>
+        <div class="container">
             <div class="hero-content">
-                <h1>Hello, I'm Michelle</h1>
-                <h2>Michelle B. Gianan</h2>
-                <p class="subtitle">BSCS Student | Aspiring Software Developer</p>
-                <p class="intro">Welcome to my personal portfolio. I'm a Computer Science student passionate about learning programming, creating projects, and exploring the world of technology.</p>
-                <a href="#about" class="btn">About Me</a>
-            </div>
-        </div>
-    </section>
-
-    <section id="about" class="about">
-        <div class="container">
-            <h2 class="section-title">About Me</h2>
-            <div class="content-card">
-                <p>Hi! I'm Michelle B. Gianan, a Bachelor of Science in Computer Science student at Catanduanes State University. I am currently developing my skills in programming, web development, and problem-solving.</p>
-                <p>As a student, I enjoy learning new technologies and challenging myself through different programming activities and projects. Although I'm still learning, I believe that every mistake and challenge helps me improve.</p>
-                <p>My goal is to become a software developer and create useful applications that can help people.</p>
-            </div>
-        </div>
-    </section>
-
-    <section id="education" class="education">
-        <div class="container">
-            <h2 class="section-title">Education</h2>
-            <div class="content-card">
-                <h3>Bachelor of Science in Computer Science</h3>
-                <p class="school">Catanduanes State University</p>
-                <p class="status">Currently Enrolled</p>
-            </div>
-        </div>
-    </section>
-
-    <section id="skills" class="skills">
-        <div class="container">
-            <h2 class="section-title">Skills & Progress</h2>
-            <p class="section-desc">Documenting my programming journey and growing skills</p>
-            <div class="skills-grid">
-                <div class="skill-card">
-                    <h3>C</h3>
-                    <p>Fundamentals, logic building, and structured programming</p>
-                </div>
-                <div class="skill-card">
-                    <h3>C++</h3>
-                    <p>Object-oriented programming, data structures, and problem solving</p>
-                </div>
-                <div class="skill-card">
-                    <h3>Java</h3>
-                    <p>Application development and clean coding practices</p>
+                <img src="profile.jpg" alt="Michelle B. Gianan" class="profile-img">
+                <div class="hero-text">
+                    <h1>Hello, I'm Michelle</h1>
+                    <h2>Michelle B. Gianan</h2>
+                    <p class="subtitle">BSCS Student | Aspiring Software Developer</p>
+                    <p class="quote">"Everything is possible if you believe in it." ✨</p>
+                    <p class="desc">Welcome to my personal portfolio. I'm a Computer Science student passionate about learning programming, creating projects, and exploring the world of technology.</p>
+                    <a href="#about" class="btn">About Me</a>
                 </div>
             </div>
         </div>
     </section>
 
-    <section id="interests" class="interests">
-        <div class="container">
-            <h2 class="section-title">Interests & Hobbies</h2>
-            <div class="content-card">
-                <ul class="hobby-list">
-                    <li>Exploring and learning more about computers</li>
-                    <li>Challenging myself through new things</li>
-                    <li>Interested in technology</li>
-                </ul>
+    <!-- ABOUT ME -->
+    <section id="about">
+        <h2 class="section-title">About Me</h2>
+<div class="card">
+            <p>Hi! I'm Michelle B. Gianan, a Bachelor of Science in Computer Science student at Catanduanes State University. I am currently developing my skills in programming, web development, and problem-solving.</p>
+            <p>As a student, I enjoy learning new technologies and challenging myself through different programming activities and projects. Although I'm still learning, I believe that every mistake and challenge helps me improve.</p>
+            <p>My goal is to become a software developer and create useful applications that can help people.</p>
+        </div>
+    </section>
+
+    <!-- EDUCATION -->
+    <section id="education">
+        <h2 class="section-title">Education</h2>
+        <div class="card edu-item">
+            <h3>Bachelor of Science in Computer Science</h3>
+            <p class="school">Catanduanes State University</p>
+            <span class="status">Currently Enrolled</span>
+        </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section id="skills">
+<h2 class="section-title">Skills & Progress</h2>
+        <p style="text-align:center; color:#6b7280; margin-bottom:2rem;">Documenting my programming journey and growing skills</p>
+        <div class="skills-grid">
+            <div class="skill-item c">
+                <div class="skill-divider"></div>
+                <h3>C</h3>
+                <p>Fundamentals, logic building, and structured programming</p>
+            </div>
+            <div class="skill-item cpp">
+                <div class="skill-divider"></div>
+                <h3>C++</h3>
+                <p>Object-oriented programming, data structures, and problem solving</p>
+            </div>
+            <div class="skill-item java">
+                <div class="skill-divider"></div>
+                <h3>Java</h3>
+                <p>Application development and clean coding practices</p>
             </div>
         </div>
     </section>
 
-    <section id="goals" class="goals">
-        <div class="container">
-            <h2 class="section-title">Learning Goals</h2>
-            <div class="content-card">
-                <ul class="goal-list">
-                    <li>Complete my degree and graduate successfully</li>
-                    <li>Have a stable job</li>
-                    <li>Become a Software Developer</li>
-                    <li>Work in a good company</li>
-                    <li>Keep growing and learning every day</li>
-                </ul>
-            </div>
+    <!-- INTERESTS & HOBBIES -->
+    <section id="interests">
+        <h2 class="section-title">Interests & Hobbies</h2>
+<div class="card">
+            <p class="list-item">Exploring and learning more about computers</p>
+            <p class="list-item">Challenging myself through new things</p>
+            <p class="list-item">Interested in technology</p>
         </div>
     </section>
-      <section id="Fun Facts" class="Fun Facts">
-        <div class="container">
-            <h2 class="section-title">Fun Facts</h2>
-            <div class="content-card">
-                <ul class="fun facts-list">
-                    <li>I love listening to music while coding</li>
-                    <li>Coffee helps me during late-night study sessions</li>
-                    <li>I belive: that progress is perfection</li>
-                    <li>I like organize and managing my time properly</li>
-                </ul>
-            </div>
-        </div>
-    </section>
-      <section id="My Journey" class="My Journey">
-        <div class="container">
-            <h2 class="section-title">My Journey</h2>
-            <div class="content-card">
-                <ul class="My Journey-list">
-                    <li>How I started</li>
-                    <li>it began with a simple curiosity-wondering how apps and websites work. I didn't know anything about coding at first, 
-                but i  wanted to understand the technology we use everyday.</li>
-                    <li>Challenges i faced:</li>
-                    <li>There were times when my code wouldn't run, and error messages felt overwhelming, But: i learned errors arent failures-they're
-                lessons that tell you exactly what to fix.</li>
-                    <li>What i've learned</li>
-                    <li>Programming is more about problem-solving than memorizing syntax. It's about patience,logical thinking, and never giving up when things is difficult</li>
-                </ul>
-            </div>
-        </div>
-    
-    </section>
-    
 
+    <!-- GOALS -->
+    <section id="goals">
+        <h2 class="section-title">Learning Goals</h2>
+        <div class="card">
+            <p class="list-item">Complete my degree and graduate successfully</p>
+            <p class="list-item">Have a stable job</p>
+            <p class="list-item">Become a Software Developer</p>
+            <p class="list-item">Work in a good company</p>
+            <p class="list-item">Keep growing and learning every day</p>
+        </div>
+    </section>
+
+    <!-- FUN FACTS -->
+    <section id="funfacts">
+        <h2 class="section-title">Fun Facts</h2>
+        <div class="card">
+            <p class="list-item">I love listening to music while coding</p>
+            <p class="list-item">Coffee helps me during late-night study sessions</p>
+<p class="list-item">I believe that progress is perfection</p>
+            <p class="list-item">I like organizing and managing my time properly</p>
+        </div>
+    </section>
+
+    <!-- MY JOURNEY -->
+    <section id="journey">
+        <h2 class="section-title">My Journey</h2>
+        <div class="card journey-block">
+            <h4>How I Started</h4>
+            <p>It began with a simple curiosity — wondering how apps and websites work. I didn't know anything about coding at first, but I wanted to understand the technology we use everyday.</p>
+            
+            <h4>Challenges I Faced</h4>
+            <p>There were times when my code wouldn't run, and error messages felt overwhelming. But I learned errors aren't failures — they're lessons that tell you exactly what to fix.</p>
+            
+            <h4>What I've Learned</h4>
+            <p>Programming is more about problem-solving than memorizing syntax. It's about patience, logical thinking, and never giving up when things are difficult.</p>
+        </div>
+    </section>
+
+    <!-- CONTACT -->
     <section id="contact" class="contact">
-        <div class="container">
-            <h2 class="section-title">Connect With Me</h2>
-            <p class="contact-text">This portfolio documents my learning journey, skills, and progress as a Computer Science student — created for my instructors and classmates.</p>
-            <p class="contact-link">GitHub: <a href="https://github.com/giannanmicha-tech" target="_blank">giannanmicha-tech</a></p>
+        <h2 class="section-title">Connect With Me</h2>
+        <div class="card">
+            <p>This portfolio documents my learning journey, skills, and progress as a Computer Science student — created for my instructors and classmates.</p>
+            <p>GitHub: <a href="https://github.com/giannanmicha-tech" target="_blank">giannanmicha-tech</a></p>
         </div>
     </section>
 
+    <!-- FOOTER -->
     <footer>
         <p>&copy; 2026 Michelle B. Gianan | BSCS — Catanduanes State University</p>
     </footer>
+
 </body>
 </html>
