@@ -27,7 +27,7 @@
             color:#3b5bdb;
             position:relative;
             letter-spacing:0.5px;
-        }
+}
         .section-title span {
             background:linear-gradient(90deg,#3b5bdb,#7c3aed);
             -webkit-background-clip:text;
@@ -60,7 +60,7 @@
             max-width:800px;
             margin:0 auto;
             border:1px solid rgba(167,139,250,0.15);
-            transition:transform 0.3s ease, box-shadow 0.3s ease;
+transition:transform 0.3s ease, box-shadow 0.3s ease;
         }
         .content-card:hover {
             transform:translateY(-3px);
@@ -69,10 +69,32 @@
         .content-card p {margin-bottom:1.2rem;color:#374151;font-size:1.05rem;}
         .content-card p:last-child {margin-bottom:0;}
 
+        /* ===== QUOTE BOX ===== */
+        .quote-box {
+            background:linear-gradient(135deg,#e0e7ff,#f3e8ff);
+            border-left:5px solid #7c3aed;
+            padding:2rem;
+            border-radius:16px;
+            max-width:700px;
+            margin:0 auto;
+            text-align:center;
+        }
+        .quote-box p {
+            font-size:1.3rem;
+            font-style:italic;
+            color:#4b5563;
+        }
+        .quote-box span {
+            display:block;
+            margin-top:1rem;
+            font-weight:700;
+            color:#6d28d9;
+        }
+
         /* ===== NAVIGATION ===== */
         .navbar {
             background:rgba(255,255,255,0.8);
-            backdrop-filter:blur(12px);
+backdrop-filter:blur(12px);
             padding:1.3rem 0;
             position:sticky;
             top:0;
@@ -104,7 +126,7 @@
             padding:0.4rem 0.2rem;
             border-bottom:2px solid transparent;
             position:relative;
-        }
+}
         .nav-links a::after {
             content:'';
             position:absolute;
@@ -138,7 +160,7 @@
         .hero-image {display:flex;justify-content:center;}
         .profile-pic {
             width:300px;
-            height:300px;
+height:300px;
             border-radius:50%;
             object-fit:cover;
             border:7px solid transparent;
@@ -166,7 +188,7 @@
             font-weight:700;
         }
         .subtitle {
-            font-size:1.15rem;
+font-size:1.15rem;
             color:#6b7280;
             margin-bottom:1.8rem;
             font-style:italic;
@@ -194,14 +216,17 @@
         }
 
         /* ===== SECTIONS BASE ===== */
-        .about, .education, .skills, .interests, .goals, .contact {
+        .about, .education, .journey, .funfacts, .skills, .interests, .goals, .quote-section, .contact {
             padding:5rem 2rem;
         }
         .about {background:rgba(255,255,255,0.5);}
-        .education {background:rgba(224,231,255,0.3);}
+.education {background:rgba(224,231,255,0.3);}
+        .journey {background:rgba(255,248,255,0.5);}
+        .funfacts {background:rgba(243,232,255,0.3);}
         .skills {background:rgba(255,255,255,0.5);}
         .interests {background:rgba(239,234,255,0.3);}
         .goals {background:rgba(255,255,255,0.5);}
+        .quote-section {background:rgba(224,231,255,0.3);}
 
         /* ===== EDUCATION ===== */
         .content-card h3 {
@@ -225,8 +250,7 @@
             font-weight:700;
             margin-top:0.6rem;
         }
-
-        /* ===== SKILLS — C / C++ / JAVA ONLY ===== */
+/* ===== SKILLS ===== */
         .skills-grid {
             display:grid;
             grid-template-columns:repeat(3,1fr);
@@ -256,22 +280,33 @@
         .skill-card:nth-child(1) h3 {color:#00599C;}
         .skill-card:nth-child(2) h3 {color:#004482;}
         .skill-card:nth-child(3) h3 {color:#f89820;}
-        .skill-card p {
+.skill-card p {
             color:#6b7280;
             font-size:0.98rem;
             line-height:1.6;
         }
 
-        /* ===== INTERESTS ===== */
-        .hobby-list li {
+        /* ===== LISTS ===== */
+        .fact-list li, .hobby-list li {
             padding:0.7rem 0;
             color:#374151;
             border-bottom:1px dashed #d4d7ff;
             font-size:1.05rem;
         }
-        .hobby-list li:last-child {border-bottom:none;}
-
-        /* ===== GOALS ===== */
+        .fact-list li:last-child, .hobby-list li:last-child {border-bottom:none;}
+        .fact-list span {color:#7c3aed;font-weight:700;}
+        .timeline li {
+            padding:1rem 0;
+            padding-left:2rem;
+            position:relative;
+            color:#374151;
+            font-size:1.05rem;
+        }
+        .timeline li::before {
+            content:'💻';
+            position:absolute;
+            left:0;
+        }
         .goal-list li {
             padding:0.8rem 0;
             color:#374151;
@@ -281,7 +316,7 @@
         }
         .goal-list li::before {
             content:'✓';
-            position:absolute;
+position:absolute;
             left:0;
             color:#7c3aed;
             font-weight:900;
@@ -317,7 +352,7 @@
             padding:2.2rem;
             text-align:center;
             color:#4b5563;
-            font-size:0.98rem;
+font-size:0.98rem;
             border-top:1px solid rgba(167,139,250,0.2);
         }
 
@@ -343,11 +378,13 @@
                 <li><a href="#home">Home</a></li>
                 <li><a href="#about">About Me</a></li>
                 <li><a href="#education">Education</a></li>
-                <li><a href="#skills">Skills</a></li>
+                <li><a href="#journey">My Journey</a></li>
+<li><a href="#skills">Skills</a></li>
+                <li><a href="#funfacts">Fun Facts</a></li>
                 <li><a href="#interests">Interests</a></li>
                 <li><a href="#goals">Goals</a></li>
+                <li><a href="#quote">Quote</a></li>
                 <li><a href="#contact">Contact</a></li>
-                <li><a href="#fun facts">Fun Facts</a></li>
             </ul>
         </div>
     </nav>
@@ -362,7 +399,7 @@
                 <h2>Michelle B. Gianan</h2>
                 <p class="subtitle">BSCS Student | Aspiring Software Developer</p>
                 <p class="intro">Welcome to my personal portfolio. I'm a Computer Science student passionate about learning programming, creating projects, and exploring the world of technology.</p>
-                <a href="#about" class="btn">About Me</a>
+<a href="#about" class="btn">Get Started</a>
             </div>
         </div>
     </section>
@@ -389,79 +426,8 @@
         </div>
     </section>
 
-    <section id="skills" class="skills">
+    <!-- ✨ NEW: MY JOURNEY SECTION -->
+    <section id="journey" class="journey">
         <div class="container">
-            <h2 class="section-title">Skills & Progress</h2>
-            <p class="section-desc">Documenting my programming journey and growing skills</p>
-            <div class="skills-grid">
-                <div class="skill-card">
-                    <h3>C</h3>
-                    <p>Fundamentals, logic building, and structured programming</p>
-                </div>
-                <div class="skill-card">
-                    <h3>C++</h3>
-                    <p>Object-oriented programming, data structures, and problem solving</p>
-                </div>
-                <div class="skill-card">
-                    <h3>Java</h3>
-                    <p>Application development and clean coding practices</p>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <section id="interests" class="interests">
-        <div class="container">
-            <h2 class="section-title">Interests & Hobbies</h2>
-            <div class="content-card">
-                <ul class="hobby-list">
-                    <li>Exploring and learning more about computers</li>
-                    <li>Challenging myself through new things</li>
-                    <li>Interested in technology</li>
-                </ul>
-            </div>
-        </div>
-    </section>
-
-    <section id="goals" class="goals">
-        <div class="container">
-            <h2 class="section-title">Learning Goals</h2>
-            <div class="content-card">
-                <ul class="goal-list">
-                    <li>Complete my degree and graduate successfully</li>
-                    <li>Have a stable job</li>
-                    <li>Become a Software Developer</li>
-                    <li>Work in a good company</li>
-                    <li>Keep growing and learning every day</li>
-                </ul>
-            </div>
-        </div>
-    </section>
-<section id="funfacts">
-    <h2 class="section-title">Fun Facts</h2>
-    <div class="divider"></div>
-    <div class="card">
-        <ul>
-            <li>I love listening to music while coding</li>
-            <li>Coffee helps me during late-night study sessions</li>
-            <li>I believe that progress is perfection</li>
-            <li>I like to organize and manage my time properly</li>
-        </ul>
-    </div>
-</section>
-
-    
-
-    <section id="contact" class="contact">
-        <div class="container">
-            <h2 class="section-title">Connect With Me</h2>
-            <p class="contact-text">This portfolio documents my learning journey, skills, and progress as a Computer Science student — created for my instructors and classmates.</p>
-            <p class="contact-link">GitHub: <a href="https://github.com/giannanmicha-tech" target="_blank">giannanmicha-tech</a></p>
-        </div>
-    </section>
-
-    <footer>
-        <p>&copy; 2026 Michelle B. Gianan | BSCS — Catanduanes State University</p>
-    </footer>
-</body>
-</html>
+            <h2 class="section-title">My <span>Journey</span></h2>
+            <p class="section-desc">Every step counts —
